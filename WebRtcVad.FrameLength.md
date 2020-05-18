@@ -1,6 +1,6 @@
 ### FrameLength `property`
 
-```
+```csharp
 public FrameLength FrameLength { get; set; }
 ```
 
