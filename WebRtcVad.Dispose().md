@@ -6,7 +6,7 @@
 
 ### Dispose() `method`
 
-```
+```csharp
 public void Dispose();
 ```
 
