@@ -8,7 +8,7 @@
 
 ### HasSpeech(byte[]) `method`
 
-```
+```csharp
 public bool HasSpeech(byte[] audioFrame);
 ```
 
@@ -34,7 +34,7 @@ standalone overload `HasSpeech(byte[], SampleRate, FrameLength)`.
 
 ### HasSpeech(byte[], SampleRate, FrameLength) `method`
 
-```
+```csharp
 public bool HasSpeech(byte[] audioFrame, SampleRate sampleRate, FrameLength frameLength);
 ```
 
@@ -51,8 +51,8 @@ Test whether the supplied frame contains speech.
 | Name | Type | Description |
 | :---- | :---- | :----------- |
 | audioFrame | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') | Single frame of audio. |
-| sampleRate | [SampleRate](WebRtcVadSharp.SampleRate) | The sample rate used to encode `audioFrame`. |
-| frameLength | [FrameLength](WebRtcVadSharp.FrameLength) | The length of the frame in `audioFrame`. |
+| sampleRate | [SampleRate](SampleRate-Enum) | The sample rate used to encode `audioFrame`. |
+| frameLength | [FrameLength](FrameLength-Enum) | The length of the frame in `audioFrame`. |
 
 ##### Remarks
 
