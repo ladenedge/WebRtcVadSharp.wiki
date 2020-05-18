@@ -4,7 +4,7 @@ Usage
 In the simplest case, you just need to instantiate a WebRtcVad object and
 supply it with a `byte[]` of audio.
 
-```
+```csharp
 bool DoesFrameContainSpeech(byte[] audioFrame)
 {
   using var vad = new WebRtcVad();
@@ -14,9 +14,9 @@ bool DoesFrameContainSpeech(byte[] audioFrame)
 
 ⚠️ Note that `WebRtcVad` implements `IDisposable`, so a `using` block is necessary.
 
-A more complicated use case might pre-configure the VAD for a particular audio format, then streaming frames over a full audio file.
+A more complicated use case might pre-configure the VAD for a particular audio format, then stream frames over a full audio file.
 
-```
+```csharp
 using var vad = new WebRtcVad()
 {
     OperatingMode = OperatingMode.Aggressive,
