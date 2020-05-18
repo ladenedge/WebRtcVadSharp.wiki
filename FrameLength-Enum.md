@@ -1,6 +1,6 @@
 ## [FrameLength](../blob/master/WebRtcVadSharp/FrameLength.cs) `enum`
 
-```
+```csharp
 public enum FrameLength
 ```
 
