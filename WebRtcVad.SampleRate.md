@@ -1,6 +1,6 @@
 ### SampleRate `property`
 
-```
+```csharp
 public SampleRate SampleRate { get; set; }
 ```
 
