@@ -1,6 +1,6 @@
 ## [SampleRate](../blob/master/WebRtcVadSharp/SampleRate.cs) `enum`
 
-```
+```csharp
 public enum SampleRate
 ```
 
