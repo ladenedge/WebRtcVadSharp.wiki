@@ -1,6 +1,6 @@
 ## [OperatingMode](../blob/master/WebRtcVadSharp/OperatingMode.cs) `enum`
 
-```
+```csharp
 public enum OperatingMode
 ```
 
