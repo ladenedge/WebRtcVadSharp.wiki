@@ -24,7 +24,7 @@ Test whether the supplied frame contains speech.
 
 | Name | Type | Description |
 | :---- | :---- | :----------- |
-| audioFrame | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') | Single frame of audio. |
+| audioFrame | [System.Byte[]](https://docs.microsoft.com/en-us/dotnet/api/system.byte) | Single frame of audio. |
 
 ##### Remarks
 
@@ -50,7 +50,7 @@ Test whether the supplied frame contains speech.
 
 | Name | Type | Description |
 | :---- | :---- | :----------- |
-| audioFrame | [System.Byte[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[] 'System.Byte[]') | Single frame of audio. |
+| audioFrame | [System.Byte[]](https://docs.microsoft.com/en-us/dotnet/api/system.byte) | Single frame of audio. |
 | sampleRate | [SampleRate](SampleRate-Enum) | The sample rate used to encode `audioFrame`. |
 | frameLength | [FrameLength](FrameLength-Enum) | The length of the frame in `audioFrame`. |
 
