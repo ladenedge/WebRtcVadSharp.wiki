@@ -1,4 +1,8 @@
-## [OperatingMode](../blob/master/WebRtcVadSharp/OperatingMode.cs) `type`
+## [OperatingMode](../blob/master/WebRtcVadSharp/OperatingMode.cs) `enum`
+
+```
+public enum OperatingMode
+```
 
 ##### Namespace
 
@@ -6,7 +10,7 @@ WebRtcVadSharp
 
 ##### Summary
 
-The VAD operating mode.  The default is [HighQuality](#F-WebRtcVadSharp-OperatingMode-HighQuality 'WebRtcVadSharp.OperatingMode.HighQuality').
+The VAD operating mode.  The default is `HighQuality`.
 
 ##### Remarks
 
@@ -23,8 +27,8 @@ In still other words:
 Note: these names come from the WebRTC source ([vad_core.c](../blob/master/WebRtcVad/webrtc/common_audio/vad/vad_core.c#L68)).
 
 |Constant|Value|Summary|
-|---|---|---|
-|`HighQuality`|0|Least aggressive speech detection for high-quality audio.|
-|`LowBitrate`|1|More aggressive speech detection for low bitrate audio.|
-|`Aggressive`|2|Aggressive speech detection for moderately noisy audio.|
-|`VeryAggressive`|3|Highly aggressive speech detection for very noisy audio.|
+|:---|:---|:---|
+|HighQuality|0|Least aggressive speech detection for high-quality audio.|
+|LowBitrate|1|More aggressive speech detection for low bitrate audio.|
+|Aggressive|2|Aggressive speech detection for moderately noisy audio.|
+|VeryAggressive|3|Highly aggressive speech detection for very noisy audio.|
