@@ -7,7 +7,7 @@
 
 ### WebRtcVad() `constructor`
 
-```
+```csharp
 public WebRtcVad();
 ```
 
@@ -17,7 +17,7 @@ Creates and initializes a WebRTC voice activity detector.
 
 ### WebRtcVad(IWebRtcDll) `constructor`
 
-```
+```csharp
 public WebRtcVad(IWebRtcDll library);
 ```
 
