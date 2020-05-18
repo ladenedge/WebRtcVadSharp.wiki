@@ -12,6 +12,10 @@ WebRtcVadSharp
 
 Sample rate of the input audio.
 
+##### Remarks
+
+WebRTC only supports specific combinations of frame sizes and sample rates.
+
 |Constant|Value|Summary|
 |:---|:---|:---|
 |Is8kHz|8000|8kHz sample rate.|
