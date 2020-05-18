@@ -2,26 +2,23 @@
 
 | Overload| Description |
 | :--- | :--- |
-| WebRtcVadSharp()| Creates and initializes a WebRTC voice activity detector.|
-| WebRtcVadSharp(IWebRtcDll) | Creates and initializes a WebRTC voice activity detector.|
+| WebRtcVad()| Creates and initializes a WebRTC voice activity detector.|
+| WebRtcVad(IWebRtcDll) | Creates and initializes a WebRTC voice activity detector.|
 
-
-<a name='M-WebRtcVadSharp-WebRtcVad-#ctor'></a>
-### WebRtcVadSharp() `constructor`
+### WebRtcVad() `constructor`
 
 ```
-public WebRtcVadSharp();
+public WebRtcVad();
 ```
 
 ##### Summary
 
 Creates and initializes a WebRTC voice activity detector.
 
-<a name='M-WebRtcVadSharp-WebRtcVad-#ctor-WebRtcVadSharp-WebRtc-IWebRtcVadDll-'></a>
-### WebRtcVadSharp(IWebRtcDll) `constructor`
+### WebRtcVad(IWebRtcDll) `constructor`
 
 ```
-public WebRtcVadSharp(IWebRtcDll library);
+public WebRtcVad(IWebRtcDll library);
 ```
 
 ##### Summary
